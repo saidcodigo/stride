@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>STRIDE | Ropa deportiva</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <header class="navbar">
+        <a href="#" class="logo">STRIDE<span>.</span></a>
+
+        <nav>
+            <a href="#inicio">Inicio</a>
+            <a href="#productos">Productos</a>
+            <a href="#nosotros">Nosotros</a>
+        </nav>
+
+        <button class="cart-button" id="openCart">
+            🛒 Carrito <span id="cartCount">0</span>
+        </button>
+    </header>
+
+    <main>
+        <section class="hero" id="inicio">
+            <div class="hero-content">
+                <p class="eyebrow">STRIDE SPORT COLLECTION</p>
+                <h1>SUPERA TUS<br><span>LÍMITES.</span></h1>
+                <p>Ropa deportiva para quienes nunca dejan de avanzar.</p>
+                <a href="#productos" class="primary-button">EXPLORAR COLECCIÓN</a>
+            </div>
+            <div class="hero-decoration">
+                <span>MOVE</span>
+                <span>FORWARD</span>
+            </div>
+        </section>
+
+        <section class="categories">
+            <div>
+                <span>01</span>
+                <h3>ESTILO</h3>
+                <p>Diseños para cada día.</p>
+            </div>
+            <div>
+                <span>02</span>
+                <h3>DEPORTE</h3>
+                <p>Comodidad en movimiento.</p>
+            </div>
+            <div>
+                <span>03</span>
+                <h3>ACTITUD</h3>
+                <p>Ve por tus objetivos.</p>
+            </div>
+        </section>
+
+        <section class="products-section" id="productos">
+            <div class="section-heading">
+                <div>
+                    <p class="eyebrow">ENCUENTRA TU ESTILO</p>
+                    <h2>COLECCIÓN <span>STRIDE</span></h2>
+                </div>
+                <p>Descubre nuestros productos deportivos.</p>
+            </div>
+
+            <div class="filters">
+                <button class="filter active" data-category="Todos">Todos</button>
+                <button class="filter" data-category="Tenis">Tenis</button>
+                <button class="filter" data-category="Playeras">Playeras</button>
+                <button class="filter" data-category="Sudaderas">Sudaderas</button>
+                <button class="filter" data-category="Pants">Pants</button>
+            </div>
+
+            <div class="product-grid" id="productGrid"></div>
+        </section>
+
+        <section class="promo" id="nosotros">
+            <div>
+                <p class="eyebrow">NO HAY LÍMITES</p>
+                <h2>EL MOVIMIENTO<br>ES TUYO.</h2>
+                <p>STRIDE: encuentra tu ritmo, construye tu estilo y sigue avanzando.</p>
+                <a href="#productos" class="primary-button">VER PRODUCTOS</a>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <a href="#" class="logo">STRIDE<span>.</span></a>
+        <p>Muévete a tu manera. © 2026 STRIDE.</p>
+    </footer>
+
+    <!-- VENTANA DEL CARRITO -->
+    <div class="cart-overlay" id="cartOverlay">
+        <div class="cart-panel">
+            <div class="cart-header">
+                <h2>Tu carrito</h2>
+                <button id="closeCart" class="close-button">✕</button>
+            </div>
+
+            <div id="cartItems" class="cart-items">
+                <p class="empty-cart">Tu carrito está vacío.</p>
+            </div>
+
+            <div class="cart-footer">
+                <h3>Total: <span id="cartTotal">$0</span></h3>
+                <button id="checkoutButton" class="primary-button checkout">
+                    CONTINUAR
+                </button>
+                <small>Demostración: no se realizan pagos reales.</small>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
